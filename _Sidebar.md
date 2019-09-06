@@ -11,3 +11,4 @@
     * [Genome Alignment](https://github.com/KarNair/BatWing/wiki/Genome-Alignment)
     * [Differential Expression](https://github.com/KarNair/BatWing/wiki/Differential-Expression)
 * [Results and Discussions](https://github.com/KarNair/BatWing/wiki/4.Results-and-Discussions)
+* [Project Plan](https://github.com/KarNair/BatWing/wiki/Project-Plan)
