@@ -4,7 +4,7 @@ There are hardly any processes in bioinformatics that are as resource and time i
 
 ## SPAdes
 
-SPAdes an assembler uses trimmed reads to create bigger scaffolds, is used both for single cell and standard assembly.
+[SPAdes](http://cab.spbu.ru/files/release3.12.0/manual.html) an assembler uses trimmed reads to create bigger scaffolds, is used both for single cell and standard assembly.
 
 
 ## SOAPdenovo
