@@ -9,6 +9,6 @@ SPAdes an assembler uses trimmed reads to create bigger scaffolds, is used both 
 
 ## SOAPdenovo
 
-It is a short read assembly software used to build a _de novo_ assemblies, specifically designed for Illumina short reads.
+[SOAPdenovo](https://vcru.wisc.edu/simonlab/bioinformatics/programs/soap/SOAPdenovo2MANUAL.txt) is a short read assembly software used to build a _de novo_ assemblies, specifically designed for Illumina short reads.
 
 
