@@ -1,13 +1,13 @@
-* Home
-* Introduction
-* Data
-* Methods and Analysis
-    * Reads Preprocessing
-    * Quality Control
-    * DNA Assembly
-    * Assembly Validation
-    * RNA Assembly
-    * Genome Annotation
-    * Genome Alignment
-    * Differential Expression
-* Results and Discussions 
+* [Home](https://github.com/KarNair/BatWing/wiki)
+* [Introduction](https://github.com/KarNair/BatWing/wiki/1.Introduction)
+* [Data](https://github.com/KarNair/BatWing/wiki/2.Data)
+* [Methods and Analysis](https://github.com/KarNair/BatWing/wiki/3.Methods-And-Analysis)
+    * [Reads Preprocessing](https://github.com/KarNair/BatWing/wiki/Read-Preprocessing)
+    * [Quality Control](https://github.com/KarNair/BatWing/wiki/Quality-Control)
+    * [DNA Assembly](https://github.com/KarNair/BatWing/wiki/DNA-Assembly)
+    * [Assembly Validation](https://github.com/KarNair/BatWing/wiki/Assembly-Validation)
+    * [RNA Assembly](https://github.com/KarNair/BatWing/wiki/RNA-Assembly)
+    * [Genome Annotation](https://github.com/KarNair/BatWing/wiki/Genome-Annotation)
+    * [Genome Alignment](https://github.com/KarNair/BatWing/wiki/Genome-Alignment)
+    * [Differential Expression](https://github.com/KarNair/BatWing/wiki/Differential-Expression)
+* [Results and Discussions](https://github.com/KarNair/BatWing/wiki/4.Results-and-Discussions)
