@@ -24,19 +24,18 @@ Evening Update: Trinity paired reads finished.
 Used MUMmer + Nucmer for Assembly validation. Used Quast on local machine.
 
 
-# August 12, 2019
+## August 12, 2019
 
 Annotation using Maker2 on Sopadenovo results with sel3 data. SNAP, Augustus training done.
 Maker run finished.
 
 
-
-#August 13, 2019
+## August 13, 2019
 
 Bowtie and Tophat finished. 
 
 
-#August 15, 2019
+## August 15, 2019
 
 HTSeq completed. CS17 hindlimb causing errors. 
 Afternoon Update: Errors couldn't be fixed. Removal of cs17 hindlimb set worked.
